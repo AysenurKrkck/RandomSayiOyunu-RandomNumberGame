@@ -1,0 +1,7 @@
+C:\Users\zeyne\OneDrive\Masaüstü\randomSayıOyunu\randomSayıOyunu\bin\Debug\randomSayıOyunu.exe.config
+C:\Users\zeyne\OneDrive\Masaüstü\randomSayıOyunu\randomSayıOyunu\bin\Debug\randomSayıOyunu.exe
+C:\Users\zeyne\OneDrive\Masaüstü\randomSayıOyunu\randomSayıOyunu\bin\Debug\randomSayıOyunu.pdb
+C:\Users\zeyne\OneDrive\Masaüstü\randomSayıOyunu\randomSayıOyunu\obj\Debug\randomSayıOyunu.csproj.AssemblyReference.cache
+C:\Users\zeyne\OneDrive\Masaüstü\randomSayıOyunu\randomSayıOyunu\obj\Debug\randomSayıOyunu.csproj.CoreCompileInputs.cache
+C:\Users\zeyne\OneDrive\Masaüstü\randomSayıOyunu\randomSayıOyunu\obj\Debug\randomSayıOyunu.exe
+C:\Users\zeyne\OneDrive\Masaüstü\randomSayıOyunu\randomSayıOyunu\obj\Debug\randomSayıOyunu.pdb
